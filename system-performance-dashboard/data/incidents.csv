@@ -1,0 +1,381 @@
+incident_id,detected_date,month,month_num,system,incident_type,severity,detected_time,resolved_time,resolution_hours,assigned_engineer,root_cause,preventable,recurrence
+INC-0001,2024-05-06,May,5,App Server 01,Disk Space Warning,High,09:28,12:42,3.22,Sarah M.,External Dependency,True,False
+INC-0002,2023-11-22,November,11,App Server 02,SSL Certificate Warning,Low,12:58,20:45,7.79,Amara B.,Human Error,True,False
+INC-0003,2024-04-09,April,4,File Server,Disk Space Warning,High,22:41,01:17,2.6,Osazuwa I.,Human Error,True,True
+INC-0004,2024-02-08,February,2,Web Server,SSL Certificate Warning,Low,10:01,13:57,3.92,Amara B.,Hardware Failure,True,False
+INC-0005,2024-05-02,May,5,Backup Server,Backup Failure,Low,20:15,02:00,5.76,Amara B.,Hardware Failure,False,False
+INC-0006,2023-09-15,September,9,Web Server,Memory Leak,Critical,15:56,18:34,2.63,Sarah M.,External Dependency,False,True
+INC-0007,2024-05-02,May,5,Database Server,SSL Certificate Warning,Medium,19:12,06:32,11.33,Patrick R.,External Dependency,True,True
+INC-0008,2023-12-31,December,12,App Server 02,Network Latency,Medium,13:16,19:07,5.84,Osazuwa I.,Configuration Error,True,False
+INC-0009,2024-01-12,January,1,Email Server,Database Timeout,Critical,07:17,08:57,1.66,Amara B.,Human Error,True,False
+INC-0010,2024-04-24,April,4,Email Server,Disk Space Warning,Medium,19:23,22:30,3.11,Sarah M.,Software Bug,True,False
+INC-0011,2024-02-18,February,2,Email Server,High CPU Usage,Low,10:03,15:13,5.17,James K.,Capacity Limit,False,False
+INC-0012,2024-04-26,April,4,Auth Server,Memory Leak,Low,06:14,11:55,5.67,Osazuwa I.,External Dependency,True,False
+INC-0013,2023-09-30,September,9,Backup Server,High CPU Usage,Critical,20:01,21:52,1.85,Sarah M.,Human Error,True,False
+INC-0014,2023-10-03,October,10,Backup Server,Database Timeout,Medium,13:22,00:08,10.78,Sarah M.,Human Error,True,False
+INC-0015,2024-02-29,February,2,File Server,Backup Failure,Low,15:43,17:30,1.8,Osazuwa I.,Hardware Failure,False,False
+INC-0016,2024-01-25,January,1,App Server 01,Disk Space Warning,Medium,10:40,20:07,9.45,Sarah M.,Capacity Limit,False,False
+INC-0017,2023-12-28,December,12,App Server 02,Authentication Failure,Critical,03:57,05:26,1.49,James K.,Configuration Error,True,False
+INC-0018,2023-09-19,September,9,VPN Gateway,Database Timeout,Critical,18:37,21:20,2.71,Osazuwa I.,Human Error,True,False
+INC-0019,2023-10-16,October,10,Database Server,Disk Space Warning,Low,11:21,13:41,2.33,Patrick R.,Capacity Limit,False,False
+INC-0020,2023-10-10,October,10,Web Server,Network Latency,Medium,14:39,22:08,7.48,Osazuwa I.,Software Bug,True,False
+INC-0021,2023-10-07,October,10,Database Server,Memory Leak,Low,20:49,23:29,2.66,Osazuwa I.,Configuration Error,False,False
+INC-0022,2023-09-13,September,9,Web Server,Database Timeout,High,15:52,19:56,4.06,Patrick R.,Capacity Limit,True,False
+INC-0023,2023-12-11,December,12,Email Server,Service Outage,Medium,14:01,20:24,6.39,Patrick R.,External Dependency,True,False
+INC-0024,2023-11-09,November,11,VPN Gateway,High CPU Usage,High,01:50,03:09,1.32,Sarah M.,Configuration Error,True,False
+INC-0025,2024-04-27,April,4,File Server,Backup Failure,Low,00:22,06:33,6.18,Osazuwa I.,Hardware Failure,True,False
+INC-0026,2023-10-29,October,10,Backup Server,Backup Failure,Medium,16:37,18:44,2.13,Sarah M.,External Dependency,True,False
+INC-0027,2024-03-11,March,3,App Server 01,Service Outage,Medium,10:07,17:19,7.19,Amara B.,Configuration Error,False,False
+INC-0028,2023-09-23,September,9,App Server 02,Memory Leak,Medium,21:26,07:04,9.64,Sarah M.,External Dependency,True,False
+INC-0029,2024-04-03,April,4,VPN Gateway,Backup Failure,High,07:08,12:23,5.25,Amara B.,Human Error,True,False
+INC-0030,2024-05-02,May,5,Email Server,Database Timeout,Critical,10:20,11:27,1.11,Amara B.,External Dependency,False,True
+INC-0031,2024-05-15,May,5,Email Server,High CPU Usage,Low,04:48,09:37,4.81,James K.,External Dependency,False,False
+INC-0032,2024-02-08,February,2,App Server 02,Database Timeout,Medium,21:10,07:24,10.23,James K.,Capacity Limit,True,False
+INC-0033,2024-05-05,May,5,App Server 02,SSL Certificate Warning,Low,00:12,07:02,6.83,Amara B.,Hardware Failure,True,False
+INC-0034,2024-01-02,January,1,Backup Server,Memory Leak,Low,14:45,19:44,4.98,Patrick R.,Human Error,False,False
+INC-0035,2023-09-29,September,9,App Server 02,Backup Failure,Low,15:28,22:17,6.82,James K.,External Dependency,True,False
+INC-0036,2024-04-28,April,4,Backup Server,Backup Failure,Medium,13:01,20:07,7.1,James K.,Human Error,False,False
+INC-0037,2024-02-22,February,2,Email Server,Database Timeout,High,14:42,15:57,1.25,Patrick R.,Configuration Error,True,False
+INC-0038,2023-09-30,September,9,Backup Server,Database Timeout,Low,07:15,12:11,4.93,Sarah M.,Human Error,True,False
+INC-0039,2023-09-29,September,9,File Server,Database Timeout,Low,03:51,09:11,5.34,Osazuwa I.,Capacity Limit,True,False
+INC-0040,2024-02-03,February,2,Web Server,Service Outage,High,09:50,15:21,5.51,Osazuwa I.,Capacity Limit,True,False
+INC-0041,2024-01-10,January,1,Auth Server,High CPU Usage,Medium,13:54,17:27,3.54,Amara B.,Capacity Limit,True,False
+INC-0042,2024-04-18,April,4,Backup Server,Network Latency,Low,21:56,00:42,2.76,Patrick R.,Capacity Limit,True,True
+INC-0043,2024-05-26,May,5,VPN Gateway,Backup Failure,Low,18:24,19:31,1.12,Osazuwa I.,Software Bug,False,False
+INC-0044,2024-03-25,March,3,Email Server,SSL Certificate Warning,Low,03:20,08:32,5.2,Amara B.,External Dependency,False,False
+INC-0045,2023-09-29,September,9,Web Server,Service Outage,High,12:03,14:52,2.83,Osazuwa I.,External Dependency,True,False
+INC-0046,2023-10-17,October,10,App Server 01,Network Latency,Critical,12:29,14:54,2.4,Patrick R.,Human Error,True,False
+INC-0047,2024-03-13,March,3,VPN Gateway,Authentication Failure,Medium,19:02,06:08,11.1,Sarah M.,Human Error,False,False
+INC-0048,2024-05-25,May,5,Database Server,Service Outage,Low,11:22,14:21,2.99,Amara B.,Software Bug,True,False
+INC-0049,2024-01-18,January,1,Database Server,Disk Space Warning,Medium,19:40,07:16,11.6,Amara B.,Configuration Error,True,True
+INC-0050,2024-05-13,May,5,App Server 01,Disk Space Warning,High,00:41,04:19,3.63,Amara B.,Hardware Failure,False,True
+INC-0051,2024-01-12,January,1,File Server,Authentication Failure,Critical,07:15,10:11,2.94,Osazuwa I.,Hardware Failure,True,False
+INC-0052,2023-12-25,December,12,App Server 01,Memory Leak,Medium,20:29,00:50,4.34,Sarah M.,External Dependency,True,False
+INC-0053,2023-09-21,September,9,Database Server,Network Latency,High,22:49,02:35,3.78,Amara B.,Hardware Failure,False,False
+INC-0054,2024-01-15,January,1,Database Server,Service Outage,High,17:43,20:23,2.67,Sarah M.,Capacity Limit,True,True
+INC-0055,2024-02-23,February,2,Auth Server,Service Outage,High,04:14,09:52,5.62,Amara B.,Hardware Failure,False,True
+INC-0056,2024-04-06,April,4,File Server,Backup Failure,High,05:38,08:01,2.39,James K.,Capacity Limit,False,False
+INC-0057,2023-12-14,December,12,Auth Server,SSL Certificate Warning,Low,18:38,02:32,7.9,Patrick R.,Hardware Failure,False,False
+INC-0058,2024-01-06,January,1,File Server,Network Latency,Low,11:01,13:31,2.5,Osazuwa I.,Software Bug,True,False
+INC-0059,2024-01-01,January,1,VPN Gateway,Disk Space Warning,Low,20:34,02:21,5.78,Amara B.,Configuration Error,True,False
+INC-0060,2023-09-05,September,9,Backup Server,Backup Failure,Critical,08:20,10:57,2.61,Patrick R.,External Dependency,True,False
+INC-0061,2024-04-07,April,4,Database Server,Backup Failure,Medium,01:11,03:36,2.41,Sarah M.,External Dependency,False,False
+INC-0062,2024-05-10,May,5,File Server,Database Timeout,Critical,16:29,17:15,0.76,Sarah M.,External Dependency,True,True
+INC-0063,2023-12-12,December,12,Backup Server,Backup Failure,Medium,18:35,02:55,8.33,Amara B.,Configuration Error,True,True
+INC-0064,2024-04-18,April,4,App Server 02,Disk Space Warning,Low,02:28,05:04,2.6,James K.,External Dependency,True,False
+INC-0065,2023-11-03,November,11,Email Server,High CPU Usage,Medium,17:13,22:11,4.96,Patrick R.,Software Bug,True,False
+INC-0066,2024-01-14,January,1,Backup Server,Network Latency,Low,01:32,04:44,3.2,James K.,Human Error,False,True
+INC-0067,2024-03-12,March,3,File Server,Service Outage,Low,04:21,07:45,3.39,Patrick R.,Software Bug,True,True
+INC-0068,2023-09-14,September,9,Auth Server,High CPU Usage,Medium,12:28,16:55,4.45,Patrick R.,Software Bug,True,False
+INC-0069,2024-04-14,April,4,App Server 02,Network Latency,Critical,08:40,09:25,0.74,Amara B.,External Dependency,False,True
+INC-0070,2024-04-28,April,4,App Server 02,Memory Leak,Medium,14:18,21:30,7.2,James K.,Human Error,True,True
+INC-0071,2023-09-06,September,9,Email Server,Disk Space Warning,Medium,07:59,10:42,2.71,Osazuwa I.,Human Error,True,False
+INC-0072,2023-10-07,October,10,Web Server,Authentication Failure,Medium,03:22,13:23,10.03,Patrick R.,Human Error,False,False
+INC-0073,2024-02-04,February,2,Email Server,Authentication Failure,Medium,05:15,14:01,8.76,Patrick R.,Software Bug,False,True
+INC-0074,2024-03-05,March,3,App Server 02,Backup Failure,Medium,13:11,00:34,11.39,Sarah M.,Configuration Error,False,True
+INC-0075,2024-01-27,January,1,Web Server,Authentication Failure,Low,17:34,00:35,7.01,Sarah M.,Configuration Error,False,False
+INC-0076,2024-01-22,January,1,Web Server,Disk Space Warning,Medium,13:29,16:49,3.32,Patrick R.,External Dependency,True,False
+INC-0077,2024-02-16,February,2,Database Server,Disk Space Warning,Medium,21:02,05:03,8.02,James K.,Configuration Error,True,True
+INC-0078,2024-02-13,February,2,VPN Gateway,Memory Leak,Medium,06:23,09:09,2.75,Sarah M.,Capacity Limit,True,False
+INC-0079,2023-12-29,December,12,Web Server,Database Timeout,Low,21:23,00:20,2.96,Sarah M.,Capacity Limit,False,False
+INC-0080,2023-11-21,November,11,Auth Server,Authentication Failure,Medium,05:07,09:43,4.6,James K.,Human Error,True,False
+INC-0081,2023-12-30,December,12,VPN Gateway,Disk Space Warning,Low,06:19,08:21,2.03,Osazuwa I.,Software Bug,False,False
+INC-0082,2024-05-13,May,5,File Server,Backup Failure,Low,22:05,03:15,5.15,James K.,Software Bug,True,False
+INC-0083,2023-12-25,December,12,Backup Server,SSL Certificate Warning,Low,17:55,20:06,2.18,Sarah M.,Human Error,True,False
+INC-0084,2024-01-10,January,1,Web Server,SSL Certificate Warning,Medium,20:59,02:12,5.22,Osazuwa I.,Hardware Failure,True,False
+INC-0085,2023-10-30,October,10,Email Server,High CPU Usage,High,15:52,18:16,2.4,Osazuwa I.,External Dependency,False,False
+INC-0086,2024-05-15,May,5,Auth Server,Backup Failure,Medium,01:55,06:51,4.93,Sarah M.,Configuration Error,True,False
+INC-0087,2023-12-01,December,12,Email Server,SSL Certificate Warning,Low,18:17,20:11,1.89,Sarah M.,External Dependency,True,True
+INC-0088,2023-12-20,December,12,Auth Server,Authentication Failure,Medium,12:53,00:12,11.32,Osazuwa I.,Hardware Failure,True,False
+INC-0089,2024-02-16,February,2,Auth Server,Network Latency,Low,16:56,23:24,6.48,Patrick R.,External Dependency,True,True
+INC-0090,2024-05-13,May,5,Backup Server,Network Latency,Medium,09:15,16:16,7.01,Sarah M.,External Dependency,True,False
+INC-0091,2024-05-03,May,5,Backup Server,Service Outage,Critical,06:28,08:24,1.94,James K.,Software Bug,False,False
+INC-0092,2023-10-26,October,10,VPN Gateway,Memory Leak,High,08:39,12:51,4.2,Osazuwa I.,Configuration Error,True,False
+INC-0093,2024-01-08,January,1,Database Server,Database Timeout,Low,17:37,00:59,7.37,Amara B.,Hardware Failure,True,False
+INC-0094,2024-02-03,February,2,Database Server,Disk Space Warning,Medium,22:51,06:07,7.27,Patrick R.,Configuration Error,True,False
+INC-0095,2024-04-27,April,4,File Server,High CPU Usage,Medium,17:29,20:54,3.41,Patrick R.,Human Error,False,False
+INC-0096,2024-04-10,April,4,VPN Gateway,Backup Failure,Low,17:43,00:39,6.93,Patrick R.,Configuration Error,True,True
+INC-0097,2024-04-03,April,4,App Server 01,Service Outage,Critical,13:08,13:58,0.83,Patrick R.,Configuration Error,True,False
+INC-0098,2024-02-12,February,2,File Server,Disk Space Warning,Medium,04:32,07:31,2.97,Osazuwa I.,Software Bug,True,False
+INC-0099,2023-09-25,September,9,Database Server,Backup Failure,Low,16:02,21:18,5.27,James K.,Hardware Failure,True,False
+INC-0100,2024-01-13,January,1,App Server 01,Disk Space Warning,Low,17:10,19:28,2.29,James K.,Human Error,False,False
+INC-0101,2023-09-24,September,9,Backup Server,Memory Leak,High,02:57,05:56,2.98,Osazuwa I.,Configuration Error,True,False
+INC-0102,2023-09-02,September,9,Email Server,Database Timeout,Medium,05:17,09:33,4.27,Amara B.,Software Bug,True,True
+INC-0103,2024-03-13,March,3,Auth Server,Service Outage,Low,19:05,23:14,4.14,Patrick R.,Software Bug,False,True
+INC-0104,2024-04-22,April,4,Database Server,Database Timeout,Low,01:32,05:53,4.36,Sarah M.,Capacity Limit,False,True
+INC-0105,2023-10-29,October,10,App Server 01,Backup Failure,Critical,05:53,07:53,2.01,James K.,Configuration Error,True,False
+INC-0106,2023-11-19,November,11,Web Server,SSL Certificate Warning,Medium,19:19,23:34,4.24,James K.,Hardware Failure,False,False
+INC-0107,2024-04-15,April,4,Web Server,High CPU Usage,Medium,18:35,00:02,5.44,Sarah M.,Capacity Limit,True,False
+INC-0108,2024-04-18,April,4,Web Server,High CPU Usage,High,12:12,15:54,3.7,Amara B.,Hardware Failure,True,False
+INC-0109,2024-03-25,March,3,Auth Server,Backup Failure,High,15:00,20:31,5.51,Patrick R.,Hardware Failure,False,False
+INC-0110,2023-12-11,December,12,App Server 02,SSL Certificate Warning,Critical,18:08,20:55,2.79,Amara B.,Configuration Error,False,False
+INC-0111,2024-03-09,March,3,VPN Gateway,Memory Leak,Critical,04:35,07:01,2.43,Amara B.,Human Error,False,False
+INC-0112,2024-03-06,March,3,Backup Server,Authentication Failure,Medium,06:53,15:51,8.97,Patrick R.,Software Bug,True,False
+INC-0113,2024-03-30,March,3,Database Server,Database Timeout,High,12:09,16:44,4.58,Patrick R.,External Dependency,True,False
+INC-0114,2023-11-16,November,11,Web Server,Authentication Failure,Low,15:18,18:59,3.68,Osazuwa I.,Configuration Error,True,False
+INC-0115,2023-09-10,September,9,App Server 01,Disk Space Warning,Medium,01:03,10:15,9.21,James K.,Configuration Error,True,False
+INC-0116,2024-04-23,April,4,App Server 02,Authentication Failure,High,05:11,09:38,4.45,Patrick R.,Software Bug,False,False
+INC-0117,2024-04-11,April,4,VPN Gateway,Authentication Failure,Low,14:22,21:13,6.84,Amara B.,Configuration Error,True,False
+INC-0118,2024-02-03,February,2,Web Server,Disk Space Warning,Medium,10:03,15:34,5.51,Amara B.,Configuration Error,True,False
+INC-0119,2024-04-15,April,4,Web Server,Memory Leak,Medium,21:12,01:08,3.93,Patrick R.,Software Bug,True,True
+INC-0120,2024-02-11,February,2,Auth Server,Backup Failure,Low,11:25,16:39,5.22,Sarah M.,Capacity Limit,True,False
+INC-0121,2023-12-13,December,12,VPN Gateway,Disk Space Warning,Low,09:17,10:25,1.13,Amara B.,Software Bug,True,True
+INC-0122,2023-11-12,November,11,VPN Gateway,Network Latency,Medium,10:28,19:42,9.23,Patrick R.,External Dependency,True,False
+INC-0123,2024-03-21,March,3,VPN Gateway,Database Timeout,Critical,04:00,06:39,2.65,James K.,Hardware Failure,True,False
+INC-0124,2023-10-06,October,10,App Server 01,Database Timeout,Medium,14:00,20:41,6.69,Sarah M.,Human Error,False,False
+INC-0125,2024-01-30,January,1,App Server 01,Disk Space Warning,Low,05:12,12:29,7.28,Osazuwa I.,Capacity Limit,True,True
+INC-0126,2024-04-16,April,4,App Server 02,High CPU Usage,High,22:02,23:31,1.49,James K.,Capacity Limit,False,False
+INC-0127,2024-04-20,April,4,File Server,Authentication Failure,Low,05:23,06:31,1.15,Amara B.,Configuration Error,False,False
+INC-0128,2023-10-22,October,10,Backup Server,Disk Space Warning,Low,03:27,05:45,2.3,Osazuwa I.,Capacity Limit,False,False
+INC-0129,2023-11-06,November,11,App Server 02,Authentication Failure,High,03:47,07:35,3.81,James K.,External Dependency,False,False
+INC-0130,2024-01-14,January,1,Auth Server,Network Latency,Medium,21:22,08:44,11.36,Amara B.,Human Error,True,False
+INC-0131,2024-01-10,January,1,File Server,High CPU Usage,Low,09:54,11:26,1.52,Sarah M.,Software Bug,False,True
+INC-0132,2024-03-30,March,3,File Server,Backup Failure,Medium,10:31,12:35,2.08,Sarah M.,External Dependency,True,True
+INC-0133,2023-11-15,November,11,Email Server,Network Latency,Low,15:54,17:21,1.45,Osazuwa I.,Hardware Failure,True,True
+INC-0134,2023-12-03,December,12,Auth Server,Authentication Failure,Low,09:17,15:29,6.2,Osazuwa I.,Software Bug,True,False
+INC-0135,2024-02-28,February,2,File Server,Backup Failure,Low,18:43,21:19,2.6,Osazuwa I.,Capacity Limit,False,True
+INC-0136,2024-04-19,April,4,Database Server,Network Latency,Medium,08:44,11:57,3.21,Patrick R.,Software Bug,True,False
+INC-0137,2024-01-25,January,1,Backup Server,Service Outage,Low,12:16,20:05,7.82,Patrick R.,Hardware Failure,True,False
+INC-0138,2023-10-17,October,10,App Server 02,Disk Space Warning,Low,00:54,02:33,1.65,Sarah M.,Hardware Failure,False,False
+INC-0139,2023-11-12,November,11,Email Server,Authentication Failure,Medium,09:26,11:43,2.29,James K.,External Dependency,True,False
+INC-0140,2024-03-28,March,3,Auth Server,Backup Failure,High,19:43,22:52,3.15,Sarah M.,Software Bug,True,False
+INC-0141,2024-04-14,April,4,Web Server,Authentication Failure,Medium,02:21,10:21,8.0,Amara B.,Capacity Limit,True,False
+INC-0142,2023-12-22,December,12,Auth Server,Database Timeout,Critical,06:36,08:59,2.38,Osazuwa I.,Capacity Limit,True,False
+INC-0143,2024-02-20,February,2,Database Server,Authentication Failure,Medium,09:19,14:33,5.23,Patrick R.,Human Error,False,False
+INC-0144,2024-02-23,February,2,App Server 01,Service Outage,Critical,15:59,18:38,2.67,Osazuwa I.,Configuration Error,False,False
+INC-0145,2024-01-28,January,1,Web Server,Network Latency,Medium,00:39,05:24,4.76,Patrick R.,Software Bug,True,False
+INC-0146,2024-01-20,January,1,VPN Gateway,Disk Space Warning,Medium,03:40,11:25,7.75,Osazuwa I.,Human Error,True,False
+INC-0147,2023-09-23,September,9,Email Server,High CPU Usage,High,06:31,11:06,4.58,Amara B.,Software Bug,True,True
+INC-0148,2024-01-18,January,1,VPN Gateway,High CPU Usage,Medium,05:48,17:24,11.6,Patrick R.,Hardware Failure,False,False
+INC-0149,2024-02-04,February,2,App Server 02,Memory Leak,High,08:14,14:14,5.99,Sarah M.,External Dependency,True,False
+INC-0150,2023-10-19,October,10,App Server 02,SSL Certificate Warning,Low,20:43,00:06,3.38,Amara B.,External Dependency,True,True
+INC-0151,2024-02-02,February,2,Auth Server,Network Latency,Low,03:42,10:17,6.58,Amara B.,Human Error,True,False
+INC-0152,2023-09-20,September,9,Backup Server,Authentication Failure,High,14:50,16:45,1.93,Amara B.,External Dependency,False,False
+INC-0153,2024-01-11,January,1,App Server 02,High CPU Usage,Low,17:11,00:31,7.34,James K.,Configuration Error,True,True
+INC-0154,2023-12-02,December,12,App Server 01,High CPU Usage,High,13:28,16:08,2.67,Sarah M.,Software Bug,True,False
+INC-0155,2023-09-12,September,9,App Server 02,High CPU Usage,Low,03:21,06:34,3.21,James K.,External Dependency,True,False
+INC-0156,2023-09-19,September,9,Auth Server,SSL Certificate Warning,Low,18:18,00:02,5.74,Patrick R.,External Dependency,True,True
+INC-0157,2024-05-23,May,5,Database Server,Network Latency,Medium,12:24,20:10,7.77,Sarah M.,Capacity Limit,False,False
+INC-0158,2023-11-20,November,11,Backup Server,Disk Space Warning,Low,19:03,23:15,4.2,Osazuwa I.,Human Error,False,False
+INC-0159,2023-10-18,October,10,Email Server,Authentication Failure,High,02:38,05:32,2.9,Osazuwa I.,Hardware Failure,False,False
+INC-0160,2024-01-24,January,1,Email Server,Database Timeout,Medium,20:38,03:16,6.63,Sarah M.,Capacity Limit,False,False
+INC-0161,2023-09-29,September,9,App Server 01,Disk Space Warning,Low,10:39,13:35,2.94,Amara B.,External Dependency,False,False
+INC-0162,2024-04-19,April,4,File Server,Service Outage,High,19:31,01:02,5.52,Patrick R.,Hardware Failure,True,True
+INC-0163,2023-12-18,December,12,File Server,Disk Space Warning,Low,18:57,00:46,5.82,Patrick R.,External Dependency,False,False
+INC-0164,2024-05-04,May,5,Web Server,SSL Certificate Warning,Medium,17:34,04:51,11.28,Osazuwa I.,Hardware Failure,True,True
+INC-0165,2023-11-26,November,11,Web Server,Service Outage,Medium,01:22,09:05,7.72,Patrick R.,Configuration Error,False,False
+INC-0166,2024-04-27,April,4,Email Server,High CPU Usage,Medium,14:27,23:11,8.73,Patrick R.,Human Error,True,False
+INC-0167,2024-03-05,March,3,Backup Server,High CPU Usage,Low,11:08,12:27,1.33,Amara B.,Capacity Limit,True,True
+INC-0168,2024-04-30,April,4,Email Server,High CPU Usage,Low,10:48,17:27,6.64,James K.,Capacity Limit,False,False
+INC-0169,2023-11-19,November,11,Web Server,Backup Failure,Low,06:31,09:09,2.64,James K.,Human Error,True,False
+INC-0170,2024-04-03,April,4,Email Server,Service Outage,Low,00:27,07:11,6.73,James K.,Hardware Failure,True,False
+INC-0171,2024-03-20,March,3,Database Server,SSL Certificate Warning,Low,13:59,20:50,6.85,Sarah M.,Configuration Error,False,False
+INC-0172,2024-01-01,January,1,Backup Server,Disk Space Warning,Medium,20:05,04:29,8.4,Patrick R.,Human Error,True,False
+INC-0173,2023-10-14,October,10,App Server 01,SSL Certificate Warning,Medium,18:56,22:29,3.55,Amara B.,Human Error,False,True
+INC-0174,2024-02-10,February,2,App Server 02,Service Outage,Medium,07:59,14:23,6.41,James K.,Hardware Failure,False,False
+INC-0175,2024-03-23,March,3,App Server 02,Database Timeout,Low,09:19,10:37,1.3,Patrick R.,Capacity Limit,True,False
+INC-0176,2023-11-05,November,11,App Server 01,SSL Certificate Warning,Medium,16:01,22:46,6.75,Osazuwa I.,Hardware Failure,False,False
+INC-0177,2024-03-03,March,3,Web Server,SSL Certificate Warning,Medium,04:57,11:47,6.84,Patrick R.,Software Bug,True,False
+INC-0178,2024-01-31,January,1,App Server 01,Disk Space Warning,Medium,18:32,20:36,2.05,Amara B.,Hardware Failure,False,False
+INC-0179,2024-05-02,May,5,VPN Gateway,High CPU Usage,High,08:22,13:06,4.73,Sarah M.,Software Bug,False,False
+INC-0180,2024-05-16,May,5,Backup Server,SSL Certificate Warning,High,18:59,00:48,5.82,Osazuwa I.,Software Bug,True,True
+INC-0181,2023-09-05,September,9,App Server 01,Memory Leak,Low,08:55,13:13,4.29,Osazuwa I.,External Dependency,True,False
+INC-0182,2024-01-24,January,1,Database Server,Disk Space Warning,Medium,07:22,19:14,11.87,Amara B.,Configuration Error,True,False
+INC-0183,2024-05-13,May,5,Database Server,Disk Space Warning,Medium,21:56,02:22,4.43,Osazuwa I.,Hardware Failure,True,True
+INC-0184,2023-09-20,September,9,App Server 02,High CPU Usage,Low,08:43,15:56,7.21,Patrick R.,Software Bug,True,True
+INC-0185,2023-09-12,September,9,Auth Server,Disk Space Warning,High,08:45,13:56,5.17,Osazuwa I.,Human Error,True,False
+INC-0186,2024-01-27,January,1,Database Server,Service Outage,Low,11:06,14:48,3.7,Patrick R.,Software Bug,True,False
+INC-0187,2024-05-01,May,5,Backup Server,SSL Certificate Warning,Medium,05:02,07:30,2.47,Sarah M.,Hardware Failure,True,False
+INC-0188,2024-02-21,February,2,Auth Server,SSL Certificate Warning,Low,11:17,17:22,6.09,Sarah M.,Configuration Error,True,True
+INC-0189,2023-09-28,September,9,File Server,Disk Space Warning,Low,13:49,19:30,5.68,James K.,Human Error,False,False
+INC-0190,2024-05-19,May,5,App Server 01,Service Outage,Low,18:38,21:14,2.59,Amara B.,External Dependency,False,False
+INC-0191,2023-12-13,December,12,Email Server,Memory Leak,High,01:33,06:21,4.8,Amara B.,Human Error,False,False
+INC-0192,2023-10-20,October,10,Auth Server,Authentication Failure,Low,10:06,12:21,2.25,Patrick R.,Configuration Error,False,False
+INC-0193,2023-11-23,November,11,App Server 02,Disk Space Warning,Low,14:49,17:08,2.31,Patrick R.,Hardware Failure,True,False
+INC-0194,2024-04-11,April,4,App Server 02,Disk Space Warning,Low,18:36,01:31,6.91,James K.,Configuration Error,True,True
+INC-0195,2024-01-02,January,1,Auth Server,Database Timeout,Low,19:19,00:56,5.61,Osazuwa I.,Hardware Failure,True,True
+INC-0196,2024-02-05,February,2,App Server 01,Network Latency,Low,09:25,12:41,3.27,Patrick R.,Hardware Failure,False,False
+INC-0197,2024-05-16,May,5,Web Server,SSL Certificate Warning,Medium,05:00,15:33,10.56,Amara B.,Capacity Limit,True,False
+INC-0198,2023-09-14,September,9,File Server,Network Latency,Low,14:37,19:31,4.9,Osazuwa I.,Capacity Limit,False,False
+INC-0199,2023-11-05,November,11,App Server 02,Authentication Failure,High,16:11,19:37,3.44,James K.,Human Error,True,False
+INC-0200,2023-12-15,December,12,File Server,Authentication Failure,Critical,02:37,03:22,0.75,James K.,Human Error,True,False
+INC-0201,2023-09-19,September,9,App Server 02,Memory Leak,High,22:02,02:37,4.58,James K.,Software Bug,True,False
+INC-0202,2024-02-24,February,2,Auth Server,SSL Certificate Warning,High,08:27,13:50,5.38,Patrick R.,External Dependency,True,False
+INC-0203,2024-05-19,May,5,File Server,Disk Space Warning,Medium,11:46,13:54,2.14,Patrick R.,External Dependency,True,False
+INC-0204,2024-01-14,January,1,VPN Gateway,High CPU Usage,Low,08:17,12:46,4.49,Osazuwa I.,Hardware Failure,True,True
+INC-0205,2023-09-01,September,9,Web Server,Authentication Failure,Critical,08:54,09:27,0.56,Amara B.,Hardware Failure,False,False
+INC-0206,2023-12-01,December,12,Auth Server,Authentication Failure,Critical,16:40,17:17,0.6,Osazuwa I.,Configuration Error,True,False
+INC-0207,2023-09-18,September,9,Web Server,Service Outage,Medium,19:46,02:31,6.75,James K.,Capacity Limit,False,True
+INC-0208,2024-05-04,May,5,Web Server,SSL Certificate Warning,High,18:26,23:37,5.18,Amara B.,Hardware Failure,False,False
+INC-0209,2024-03-19,March,3,App Server 01,Service Outage,Medium,09:55,17:17,7.37,James K.,Hardware Failure,True,False
+INC-0210,2024-02-24,February,2,VPN Gateway,Backup Failure,Medium,16:14,20:36,4.36,Osazuwa I.,Human Error,True,False
+INC-0211,2024-04-11,April,4,App Server 02,Disk Space Warning,Low,17:02,21:38,4.61,James K.,Hardware Failure,False,True
+INC-0212,2024-04-29,April,4,Email Server,Memory Leak,Medium,22:53,04:46,5.9,James K.,Capacity Limit,True,False
+INC-0213,2023-09-06,September,9,Backup Server,Authentication Failure,Low,03:48,10:09,6.36,James K.,Capacity Limit,True,True
+INC-0214,2023-10-10,October,10,Database Server,Authentication Failure,High,12:01,14:42,2.68,Sarah M.,Hardware Failure,True,True
+INC-0215,2024-02-11,February,2,Web Server,Authentication Failure,Low,14:54,17:51,2.95,Sarah M.,Human Error,True,True
+INC-0216,2024-04-10,April,4,VPN Gateway,Disk Space Warning,Medium,19:50,02:22,6.53,Sarah M.,Hardware Failure,False,False
+INC-0217,2024-04-13,April,4,App Server 02,Service Outage,Low,05:49,12:29,6.66,James K.,Human Error,True,True
+INC-0218,2023-12-27,December,12,VPN Gateway,Memory Leak,Medium,16:19,00:24,8.08,Osazuwa I.,Human Error,True,True
+INC-0219,2023-09-24,September,9,Database Server,Network Latency,Medium,04:23,10:34,6.19,Osazuwa I.,Capacity Limit,False,False
+INC-0220,2023-11-18,November,11,Email Server,Backup Failure,Medium,22:06,02:59,4.88,Patrick R.,Capacity Limit,True,False
+INC-0221,2023-10-17,October,10,Backup Server,Network Latency,Low,01:21,04:45,3.4,James K.,External Dependency,False,False
+INC-0222,2023-09-23,September,9,Email Server,Disk Space Warning,Low,13:20,16:50,3.5,Osazuwa I.,External Dependency,True,False
+INC-0223,2023-11-10,November,11,Backup Server,SSL Certificate Warning,High,04:00,05:15,1.26,James K.,Human Error,True,False
+INC-0224,2024-03-11,March,3,App Server 01,Backup Failure,Medium,15:35,02:29,10.9,Patrick R.,Human Error,False,True
+INC-0225,2024-05-11,May,5,Database Server,Backup Failure,Low,10:32,12:05,1.55,Sarah M.,Software Bug,True,False
+INC-0226,2024-01-29,January,1,Web Server,High CPU Usage,Low,04:44,06:53,2.15,James K.,Human Error,True,False
+INC-0227,2024-02-01,February,2,App Server 01,Authentication Failure,High,14:52,19:31,4.64,James K.,Capacity Limit,True,False
+INC-0228,2024-02-01,February,2,File Server,Network Latency,Medium,05:59,15:05,9.1,Patrick R.,Hardware Failure,True,False
+INC-0229,2024-02-09,February,2,App Server 02,SSL Certificate Warning,Medium,17:00,22:09,5.16,Sarah M.,Capacity Limit,True,False
+INC-0230,2024-05-26,May,5,Web Server,Backup Failure,Medium,06:36,15:20,8.73,Patrick R.,Software Bug,True,False
+INC-0231,2024-05-01,May,5,VPN Gateway,Memory Leak,Medium,22:32,03:17,4.76,Osazuwa I.,Configuration Error,True,False
+INC-0232,2024-05-29,May,5,File Server,Memory Leak,High,16:35,19:36,3.01,Patrick R.,Capacity Limit,False,False
+INC-0233,2023-12-20,December,12,Database Server,High CPU Usage,Medium,17:53,02:25,8.53,Patrick R.,Hardware Failure,True,False
+INC-0234,2023-12-31,December,12,Backup Server,Network Latency,Low,02:22,10:16,7.9,James K.,External Dependency,False,False
+INC-0235,2024-03-08,March,3,App Server 02,Authentication Failure,Medium,13:00,15:30,2.5,Osazuwa I.,Configuration Error,True,False
+INC-0236,2023-10-28,October,10,Backup Server,Service Outage,Medium,19:41,23:05,3.41,James K.,Hardware Failure,False,False
+INC-0237,2024-05-03,May,5,Auth Server,SSL Certificate Warning,Critical,12:38,13:55,1.29,Sarah M.,Capacity Limit,True,False
+INC-0238,2023-09-11,September,9,Backup Server,Disk Space Warning,High,13:17,14:36,1.32,James K.,Software Bug,True,False
+INC-0239,2024-05-15,May,5,App Server 01,Authentication Failure,Medium,16:59,23:09,6.16,James K.,External Dependency,False,True
+INC-0240,2024-02-10,February,2,Email Server,Backup Failure,High,04:22,10:17,5.92,Patrick R.,Hardware Failure,False,True
+INC-0241,2024-05-18,May,5,Backup Server,Disk Space Warning,High,19:07,20:27,1.33,Sarah M.,Configuration Error,True,False
+INC-0242,2023-09-08,September,9,App Server 01,Disk Space Warning,Medium,04:18,15:47,11.49,James K.,Configuration Error,True,True
+INC-0243,2023-11-19,November,11,App Server 01,Network Latency,Medium,10:54,18:40,7.77,James K.,Human Error,True,False
+INC-0244,2023-11-13,November,11,App Server 02,Database Timeout,Low,18:02,23:35,5.55,Sarah M.,Capacity Limit,True,False
+INC-0245,2024-01-08,January,1,Database Server,High CPU Usage,Critical,20:10,21:17,1.11,Osazuwa I.,Human Error,True,False
+INC-0246,2024-03-06,March,3,Backup Server,SSL Certificate Warning,Critical,16:27,17:41,1.24,James K.,External Dependency,False,False
+INC-0247,2024-05-03,May,5,Web Server,Memory Leak,High,00:07,04:38,4.52,James K.,Hardware Failure,False,True
+INC-0248,2024-03-05,March,3,Web Server,High CPU Usage,Medium,05:52,11:54,6.04,Osazuwa I.,Capacity Limit,True,True
+INC-0249,2023-09-20,September,9,VPN Gateway,High CPU Usage,Critical,04:16,06:08,1.85,James K.,Capacity Limit,False,False
+INC-0250,2023-09-06,September,9,Backup Server,Network Latency,Low,12:17,20:13,7.93,Sarah M.,Configuration Error,True,False
+INC-0251,2023-09-21,September,9,Web Server,Service Outage,Low,12:06,14:35,2.48,Sarah M.,Configuration Error,True,False
+INC-0252,2024-01-02,January,1,App Server 01,Authentication Failure,Low,04:32,07:22,2.84,Patrick R.,Capacity Limit,True,True
+INC-0253,2023-12-19,December,12,App Server 02,SSL Certificate Warning,Critical,01:00,02:37,1.6,Osazuwa I.,Human Error,True,False
+INC-0254,2023-10-29,October,10,Auth Server,Database Timeout,Low,17:07,20:14,3.12,Osazuwa I.,Capacity Limit,True,True
+INC-0255,2024-04-29,April,4,File Server,Network Latency,Low,12:03,14:26,2.39,James K.,Human Error,False,True
+INC-0256,2024-02-02,February,2,Auth Server,Backup Failure,Low,10:38,16:30,5.87,Amara B.,Human Error,True,False
+INC-0257,2023-11-12,November,11,Web Server,SSL Certificate Warning,Medium,09:30,15:08,5.64,Patrick R.,Hardware Failure,False,False
+INC-0258,2024-02-04,February,2,Email Server,Memory Leak,High,11:28,16:40,5.21,Amara B.,Configuration Error,True,False
+INC-0259,2024-04-15,April,4,Database Server,High CPU Usage,Medium,13:36,16:15,2.65,Osazuwa I.,Software Bug,False,False
+INC-0260,2023-10-27,October,10,VPN Gateway,Disk Space Warning,High,12:52,15:57,3.08,Osazuwa I.,Software Bug,False,False
+INC-0261,2024-04-04,April,4,File Server,Memory Leak,High,10:19,16:16,5.96,Amara B.,Human Error,True,False
+INC-0262,2024-04-07,April,4,Auth Server,SSL Certificate Warning,High,05:56,09:05,3.15,Patrick R.,Capacity Limit,True,False
+INC-0263,2024-05-19,May,5,Auth Server,Memory Leak,Low,14:19,21:59,7.67,Patrick R.,Capacity Limit,True,True
+INC-0264,2024-04-15,April,4,App Server 01,Memory Leak,Low,18:50,22:16,3.43,Amara B.,External Dependency,False,False
+INC-0265,2024-01-20,January,1,Email Server,Network Latency,Medium,17:17,21:51,4.57,Patrick R.,Software Bug,False,False
+INC-0266,2024-05-13,May,5,Web Server,Disk Space Warning,Low,04:21,10:57,6.6,Amara B.,External Dependency,True,True
+INC-0267,2024-02-10,February,2,Email Server,SSL Certificate Warning,Medium,15:52,19:57,4.1,Patrick R.,Hardware Failure,True,False
+INC-0268,2024-05-22,May,5,Auth Server,Disk Space Warning,Low,14:31,22:29,7.97,Amara B.,Hardware Failure,False,False
+INC-0269,2024-04-09,April,4,File Server,Memory Leak,Medium,07:20,18:13,10.89,Osazuwa I.,Software Bug,True,False
+INC-0270,2024-04-23,April,4,Auth Server,High CPU Usage,Medium,02:00,10:22,8.37,James K.,Human Error,True,True
+INC-0271,2023-09-04,September,9,App Server 01,Disk Space Warning,Low,07:35,14:33,6.97,Amara B.,Software Bug,True,False
+INC-0272,2024-01-20,January,1,Auth Server,SSL Certificate Warning,High,01:30,02:50,1.35,Amara B.,Hardware Failure,True,False
+INC-0273,2024-02-04,February,2,Web Server,Service Outage,Critical,16:01,17:40,1.65,Patrick R.,Software Bug,True,False
+INC-0274,2023-09-21,September,9,App Server 01,Network Latency,Critical,17:44,19:54,2.17,Amara B.,Human Error,True,False
+INC-0275,2023-10-07,October,10,App Server 02,Network Latency,Low,08:47,15:29,6.7,Patrick R.,External Dependency,True,False
+INC-0276,2024-01-09,January,1,VPN Gateway,Service Outage,Medium,05:01,09:19,4.31,Sarah M.,External Dependency,False,True
+INC-0277,2023-09-17,September,9,App Server 01,Service Outage,Medium,09:36,15:44,6.14,Amara B.,Hardware Failure,True,False
+INC-0278,2024-02-25,February,2,Email Server,Authentication Failure,Low,14:51,21:49,6.96,Sarah M.,Software Bug,False,False
+INC-0279,2023-09-21,September,9,Web Server,Database Timeout,Medium,03:40,15:32,11.88,Amara B.,Configuration Error,True,False
+INC-0280,2024-01-29,January,1,VPN Gateway,Authentication Failure,Medium,05:31,10:35,5.06,Patrick R.,Configuration Error,True,False
+INC-0281,2024-01-27,January,1,Email Server,High CPU Usage,High,15:54,20:22,4.48,Amara B.,Configuration Error,True,False
+INC-0282,2023-11-22,November,11,VPN Gateway,Service Outage,Low,00:25,07:32,7.12,James K.,Configuration Error,False,True
+INC-0283,2023-09-04,September,9,VPN Gateway,Database Timeout,High,06:06,09:10,3.07,Patrick R.,Human Error,False,True
+INC-0284,2024-04-30,April,4,Backup Server,Network Latency,Low,07:02,14:24,7.38,Patrick R.,Hardware Failure,True,False
+INC-0285,2023-10-12,October,10,Auth Server,Authentication Failure,Medium,01:50,05:15,3.41,James K.,Software Bug,True,False
+INC-0286,2023-10-09,October,10,App Server 01,Backup Failure,Low,17:11,18:46,1.59,Patrick R.,Configuration Error,True,True
+INC-0287,2024-03-07,March,3,App Server 02,Service Outage,Low,00:31,08:12,7.68,Osazuwa I.,External Dependency,False,False
+INC-0288,2024-04-23,April,4,File Server,Network Latency,High,03:42,08:34,4.86,Amara B.,Software Bug,True,True
+INC-0289,2024-03-28,March,3,Auth Server,Database Timeout,High,15:24,19:51,4.45,Patrick R.,External Dependency,False,False
+INC-0290,2023-10-22,October,10,File Server,Authentication Failure,Critical,07:09,08:06,0.96,Amara B.,Capacity Limit,True,False
+INC-0291,2024-04-10,April,4,Database Server,SSL Certificate Warning,Medium,09:57,12:25,2.46,Amara B.,Hardware Failure,False,False
+INC-0292,2023-10-05,October,10,Auth Server,Database Timeout,High,04:08,06:06,1.98,Amara B.,Human Error,False,False
+INC-0293,2023-12-30,December,12,Auth Server,Service Outage,Medium,19:54,05:40,9.77,James K.,Human Error,True,False
+INC-0294,2024-04-02,April,4,Backup Server,Service Outage,Low,07:56,12:03,4.11,Osazuwa I.,Capacity Limit,True,False
+INC-0295,2024-02-05,February,2,App Server 01,High CPU Usage,High,10:00,15:07,5.12,Amara B.,Software Bug,False,False
+INC-0296,2024-02-12,February,2,Email Server,SSL Certificate Warning,Medium,16:06,04:04,11.98,Sarah M.,Configuration Error,True,False
+INC-0297,2024-01-25,January,1,VPN Gateway,Backup Failure,Low,15:44,20:16,4.53,Osazuwa I.,Capacity Limit,True,False
+INC-0298,2023-10-02,October,10,Database Server,Network Latency,Low,20:07,03:25,7.3,Amara B.,Software Bug,False,False
+INC-0299,2024-04-15,April,4,Auth Server,SSL Certificate Warning,Low,18:18,23:45,5.45,Patrick R.,Software Bug,True,False
+INC-0300,2023-11-10,November,11,Database Server,Backup Failure,Low,16:27,19:58,3.52,Amara B.,Configuration Error,True,True
+INC-0301,2024-03-31,March,3,App Server 02,Authentication Failure,Low,07:17,09:17,2.01,Patrick R.,Human Error,True,True
+INC-0302,2023-10-25,October,10,Email Server,SSL Certificate Warning,Medium,07:15,17:05,9.83,Sarah M.,Capacity Limit,True,True
+INC-0303,2023-09-04,September,9,Email Server,Backup Failure,Medium,17:03,03:45,10.71,James K.,Hardware Failure,False,True
+INC-0304,2024-04-13,April,4,Database Server,Service Outage,Low,01:41,07:43,6.03,Amara B.,Configuration Error,True,True
+INC-0305,2024-03-27,March,3,App Server 01,SSL Certificate Warning,Medium,17:46,01:06,7.32,Amara B.,External Dependency,True,False
+INC-0306,2023-09-01,September,9,Database Server,Authentication Failure,Low,03:44,11:01,7.29,Amara B.,Human Error,True,False
+INC-0307,2023-10-22,October,10,Database Server,Backup Failure,Low,14:06,21:09,7.04,Sarah M.,External Dependency,True,False
+INC-0308,2023-09-15,September,9,Auth Server,Authentication Failure,High,06:34,10:04,3.51,James K.,Configuration Error,True,False
+INC-0309,2024-05-31,May,5,App Server 02,SSL Certificate Warning,Low,05:56,06:59,1.05,Patrick R.,Software Bug,True,False
+INC-0310,2024-05-21,May,5,Auth Server,Service Outage,Low,21:20,00:16,2.94,Sarah M.,Software Bug,True,False
+INC-0311,2024-04-06,April,4,Database Server,SSL Certificate Warning,Low,20:06,03:13,7.12,Patrick R.,Human Error,False,True
+INC-0312,2024-05-07,May,5,Email Server,Authentication Failure,Low,16:35,20:14,3.66,Amara B.,Software Bug,True,True
+INC-0313,2024-01-06,January,1,App Server 01,Database Timeout,Medium,06:15,15:34,9.33,Amara B.,External Dependency,False,True
+INC-0314,2024-05-25,May,5,Auth Server,Authentication Failure,Medium,18:50,04:25,9.58,Patrick R.,Software Bug,True,False
+INC-0315,2023-12-14,December,12,VPN Gateway,Database Timeout,Critical,12:43,14:00,1.28,Patrick R.,Configuration Error,False,True
+INC-0316,2024-01-18,January,1,App Server 01,Network Latency,Low,10:52,13:00,2.13,Amara B.,External Dependency,False,False
+INC-0317,2023-09-27,September,9,VPN Gateway,Service Outage,Critical,21:12,23:18,2.11,Amara B.,Human Error,True,False
+INC-0318,2024-01-12,January,1,Web Server,Service Outage,Low,16:45,00:15,7.49,Amara B.,External Dependency,False,False
+INC-0319,2023-11-21,November,11,App Server 02,High CPU Usage,Medium,13:21,17:44,4.38,James K.,Capacity Limit,False,False
+INC-0320,2024-03-25,March,3,App Server 02,Backup Failure,Low,22:25,04:23,5.96,James K.,Capacity Limit,True,False
+INC-0321,2023-11-17,November,11,Web Server,High CPU Usage,Medium,17:01,23:43,6.7,Osazuwa I.,Human Error,True,True
+INC-0322,2024-04-05,April,4,Web Server,Disk Space Warning,Medium,22:36,09:13,10.61,Patrick R.,External Dependency,True,False
+INC-0323,2023-12-23,December,12,Database Server,SSL Certificate Warning,Low,19:27,21:18,1.84,Sarah M.,External Dependency,True,True
+INC-0324,2024-03-20,March,3,Database Server,SSL Certificate Warning,Medium,18:30,04:44,10.24,James K.,Capacity Limit,False,False
+INC-0325,2024-03-30,March,3,App Server 01,Memory Leak,High,01:59,03:49,1.84,James K.,Capacity Limit,True,True
+INC-0326,2023-12-24,December,12,App Server 02,Authentication Failure,Medium,08:43,16:51,8.13,Osazuwa I.,Hardware Failure,True,True
+INC-0327,2024-04-25,April,4,Auth Server,Network Latency,Low,12:15,19:23,7.13,Patrick R.,Software Bug,True,False
+INC-0328,2024-02-26,February,2,Auth Server,Backup Failure,Low,00:19,02:04,1.74,Osazuwa I.,Software Bug,True,True
+INC-0329,2024-03-08,March,3,App Server 02,Backup Failure,Low,01:30,07:28,5.97,Amara B.,Human Error,True,False
+INC-0330,2023-11-04,November,11,Web Server,SSL Certificate Warning,High,04:14,08:07,3.87,Osazuwa I.,Configuration Error,False,False
+INC-0331,2024-02-14,February,2,App Server 01,Service Outage,High,22:14,04:09,5.92,Patrick R.,Configuration Error,False,False
+INC-0332,2024-01-27,January,1,Database Server,Authentication Failure,Low,17:22,21:05,3.73,Osazuwa I.,Hardware Failure,True,False
+INC-0333,2024-05-20,May,5,Web Server,Network Latency,Medium,15:40,20:41,5.01,James K.,External Dependency,True,True
+INC-0334,2024-04-02,April,4,File Server,SSL Certificate Warning,Low,19:52,02:15,6.37,Patrick R.,Capacity Limit,True,False
+INC-0335,2024-02-01,February,2,Backup Server,Network Latency,Critical,12:29,15:14,2.76,James K.,Configuration Error,True,True
+INC-0336,2023-10-28,October,10,App Server 01,Service Outage,High,05:41,09:22,3.69,Sarah M.,Hardware Failure,True,False
+INC-0337,2023-09-21,September,9,Backup Server,Service Outage,Low,21:51,00:51,3.01,Amara B.,Human Error,True,False
+INC-0338,2024-01-23,January,1,VPN Gateway,Disk Space Warning,Low,08:10,12:01,3.85,Amara B.,Software Bug,True,False
+INC-0339,2023-11-14,November,11,Database Server,Network Latency,Medium,19:55,01:24,5.48,James K.,Human Error,True,False
+INC-0340,2024-04-06,April,4,Email Server,Authentication Failure,Critical,22:24,23:16,0.87,Sarah M.,Human Error,False,False
+INC-0341,2023-10-18,October,10,Database Server,Service Outage,Medium,01:15,05:41,4.44,Osazuwa I.,Human Error,True,False
+INC-0342,2023-10-27,October,10,Backup Server,Backup Failure,High,17:23,21:42,4.33,James K.,Capacity Limit,True,False
+INC-0343,2024-05-04,May,5,Auth Server,Database Timeout,High,15:06,18:05,2.98,Amara B.,Software Bug,True,False
+INC-0344,2024-01-19,January,1,App Server 02,Network Latency,High,08:37,10:34,1.95,Osazuwa I.,Hardware Failure,False,True
+INC-0345,2024-01-21,January,1,File Server,High CPU Usage,Medium,14:19,17:41,3.37,Sarah M.,Configuration Error,True,False
+INC-0346,2024-03-27,March,3,App Server 01,Memory Leak,Medium,16:32,04:01,11.48,Amara B.,Software Bug,False,True
+INC-0347,2024-02-25,February,2,VPN Gateway,SSL Certificate Warning,Medium,12:24,16:22,3.97,Osazuwa I.,External Dependency,True,True
+INC-0348,2024-03-30,March,3,App Server 02,Authentication Failure,Critical,05:03,06:02,0.98,Patrick R.,Human Error,False,False
+INC-0349,2024-01-07,January,1,VPN Gateway,Service Outage,Medium,22:03,03:11,5.12,Patrick R.,External Dependency,True,False
+INC-0350,2023-10-19,October,10,Web Server,Network Latency,High,21:35,23:06,1.52,James K.,Human Error,True,False
+INC-0351,2023-11-19,November,11,App Server 01,SSL Certificate Warning,Medium,06:22,11:46,5.39,Amara B.,Configuration Error,True,False
+INC-0352,2024-05-13,May,5,Auth Server,Service Outage,Medium,16:50,19:31,2.67,Amara B.,Capacity Limit,True,True
+INC-0353,2024-03-06,March,3,App Server 01,Memory Leak,High,18:40,23:48,5.13,Amara B.,External Dependency,True,False
+INC-0354,2024-02-09,February,2,Email Server,Network Latency,Medium,05:55,16:56,11.01,Sarah M.,External Dependency,True,False
+INC-0355,2023-09-09,September,9,File Server,Disk Space Warning,High,21:14,03:09,5.91,Osazuwa I.,Human Error,False,False
+INC-0356,2024-05-29,May,5,VPN Gateway,Database Timeout,Medium,04:46,07:11,2.41,James K.,External Dependency,True,False
+INC-0357,2023-10-12,October,10,File Server,Authentication Failure,Low,17:59,21:53,3.89,Amara B.,External Dependency,True,False
+INC-0358,2023-11-09,November,11,Email Server,Disk Space Warning,Low,21:35,00:21,2.78,Patrick R.,External Dependency,False,False
+INC-0359,2024-03-06,March,3,Web Server,Service Outage,Medium,08:14,12:19,4.09,Patrick R.,External Dependency,True,False
+INC-0360,2024-03-21,March,3,App Server 02,High CPU Usage,Low,15:30,18:09,2.65,Sarah M.,Capacity Limit,False,True
+INC-0361,2023-10-14,October,10,Web Server,Backup Failure,Low,14:57,17:26,2.48,Osazuwa I.,Software Bug,False,True
+INC-0362,2023-12-14,December,12,App Server 01,Service Outage,Low,15:22,20:54,5.53,James K.,Hardware Failure,True,False
+INC-0363,2023-11-01,November,11,Backup Server,Service Outage,Medium,02:12,09:48,7.6,Sarah M.,Capacity Limit,True,False
+INC-0364,2023-11-10,November,11,Auth Server,Authentication Failure,Low,14:25,16:18,1.87,Osazuwa I.,Configuration Error,False,False
+INC-0365,2024-02-14,February,2,Database Server,Authentication Failure,Low,20:17,23:35,3.29,Patrick R.,Human Error,False,False
+INC-0366,2023-10-13,October,10,VPN Gateway,Backup Failure,Medium,18:11,02:13,8.03,Patrick R.,Hardware Failure,True,True
+INC-0367,2024-03-28,March,3,App Server 02,Authentication Failure,Medium,19:33,04:40,9.11,Osazuwa I.,Capacity Limit,False,False
+INC-0368,2024-05-16,May,5,Web Server,Database Timeout,Medium,17:58,21:21,3.39,Osazuwa I.,Capacity Limit,True,True
+INC-0369,2023-11-18,November,11,Web Server,Memory Leak,Medium,16:01,02:21,10.34,Osazuwa I.,Hardware Failure,False,False
+INC-0370,2023-12-06,December,12,Database Server,High CPU Usage,Critical,12:44,14:50,2.1,Amara B.,Software Bug,False,False
+INC-0371,2023-09-18,September,9,VPN Gateway,SSL Certificate Warning,Low,22:06,01:08,3.03,Patrick R.,Capacity Limit,True,False
+INC-0372,2023-10-18,October,10,Email Server,Backup Failure,Medium,21:52,04:29,6.62,Amara B.,Human Error,True,True
+INC-0373,2024-03-04,March,3,File Server,Backup Failure,Low,01:36,08:32,6.94,Patrick R.,External Dependency,False,False
+INC-0374,2024-01-13,January,1,Database Server,High CPU Usage,Medium,22:25,07:20,8.92,Osazuwa I.,Human Error,True,False
+INC-0375,2023-09-21,September,9,Auth Server,Service Outage,Critical,09:26,11:07,1.69,Sarah M.,Human Error,True,True
+INC-0376,2024-02-28,February,2,Auth Server,Backup Failure,Medium,21:41,04:42,7.02,Amara B.,Hardware Failure,True,True
+INC-0377,2024-01-22,January,1,VPN Gateway,High CPU Usage,Low,02:06,07:26,5.32,Sarah M.,Human Error,False,False
+INC-0378,2024-05-23,May,5,Web Server,Backup Failure,Medium,15:20,19:12,3.88,Sarah M.,Software Bug,True,True
+INC-0379,2024-02-25,February,2,File Server,High CPU Usage,Low,20:19,02:16,5.95,Sarah M.,Software Bug,True,True
+INC-0380,2024-05-13,May,5,Database Server,Authentication Failure,Critical,10:37,13:10,2.56,Patrick R.,Hardware Failure,False,False
